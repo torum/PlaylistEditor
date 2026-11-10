@@ -26,7 +26,7 @@ public partial class App : Application
 
     // Data folder and Config file path.
     private static readonly string _envDataFolder = Environment.GetFolderPath(Environment.SpecialFolder.ApplicationData);
-    public static string AppDataFolder { get; } = System.IO.Path.Combine(System.IO.Path.Combine(_envDataFolder, AppDeveloper), AppName);
+    public static string AppDataFolder { get; } = System.IO.Path.Combine(_envDataFolder, AppDeveloper, AppName);
     public static string AppConfigFilePath { get; } = System.IO.Path.Combine(AppDataFolder, AppName + ".config");
 
     public override void Initialize()

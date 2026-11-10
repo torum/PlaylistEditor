@@ -79,7 +79,7 @@ public class StorageService : IStorageService
 
         var files = await topLevel.StorageProvider.OpenFilePickerAsync(options);
 
-        if (files.Any())
+        if (files.Count > 0)
         {
             var file = files[0];
             return (file.Path.LocalPath);
@@ -138,7 +138,7 @@ public class StorageService : IStorageService
 
         var files = await topLevel.StorageProvider.OpenFilePickerAsync(options);
 
-        if (files.Any())
+        if (files.Count > 0)
         {
             var file = files[0];
             var stream = await file.OpenReadAsync();
