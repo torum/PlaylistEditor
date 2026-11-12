@@ -6,6 +6,7 @@
     <ApplicationManifest>app.manifest</ApplicationManifest>
     <AvaloniaUseCompiledBindingsByDefault>true</AvaloniaUseCompiledBindingsByDefault>
 	  <IsAotCompatible>true</IsAotCompatible>
+	  <Features>runtime-async=on</Features>
 
 	  <ApplicationIcon>Assets\PlaylistEditor.ico</ApplicationIcon>
 	  <AssemblyName>PlaylistEditor</AssemblyName>
