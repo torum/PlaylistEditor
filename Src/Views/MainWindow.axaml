@@ -50,7 +50,7 @@
 	                        <MenuItem Header="Add Files to Playlist" Command="{Binding AddFilesCommand}" />
 	                        <Separator />
 	                        <MenuItem Header="Save as iTunes Txt" Command="{Binding SaveAsItunesTxtCommand}" />
-	                        <MenuItem Header="Save as M3U (ANSI)" Command="{Binding SaveAsM3uAnsiCommand}" />
+	                        <MenuItem Header="Save as M3U (System)" Command="{Binding SaveAsM3uAnsiCommand}" />
 	                        <MenuItem Header="Save as M3U (UTF-8)" Command="{Binding SaveAsM3uUtf8Command}" />
 	                        <MenuItem Header="Save as M3U8 (UTF-8)" Command="{Binding SaveAsM3u8Utf8Command}" />
 	                        <MenuItem Header="Save as M3U8 (UTF-8 BOM)" Command="{Binding SaveAsM3uUtf8BomCommand}" />

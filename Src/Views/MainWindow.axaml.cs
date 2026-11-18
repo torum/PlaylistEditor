@@ -581,7 +581,7 @@ public partial class MainWindow : Window
             return;
         }
 
-        Debug.WriteLine($"Window_Closing: IsDirty = {_mainViewModel.IsDirty}");
+        //Debug.WriteLine($"Window_Closing: IsDirty = {_mainViewModel.IsDirty}");
 
         if (_dialogService.IsDialogOpen)
         {
@@ -590,7 +590,7 @@ public partial class MainWindow : Window
             return;
         }
 
-        if (_mainViewModel.IsDirty)
+        if (_mainViewModel.IsDirty && _mainViewModel.Items.Count > 0)
         {
             e.Cancel = true;
             var confirm = await _dialogService.ShowConfirmAsync(
